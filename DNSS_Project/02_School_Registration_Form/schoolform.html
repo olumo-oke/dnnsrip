@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DNSS | School Security Registration Form</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#25271F;--slate:#263B2E;--green:#28583B;--red:#A92732;--gold:#D7A62A;--paper:#F3F0E6;--muted:#625F53}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'Public Sans',Arial,sans-serif;font-size:16px;line-height:1.65}
+header{background:linear-gradient(135deg,#263B2E,#1D2D22);color:#fff;border-bottom:4px solid var(--gold);padding:28px 20px;text-align:center}
+.header-brand{display:flex;align-items:center;justify-content:center;gap:16px;max-width:900px;margin:0 auto;text-align:left}.header-logo{width:72px;height:72px;object-fit:contain;background:#fff;border:2px solid var(--gold);border-radius:50%;padding:4px;flex:none}.brand{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-size:30px;font-weight:700;line-height:1.05}
+.brand small{display:block;font-family:'Public Sans',Arial,sans-serif;font-size:11px;letter-spacing:.16em;color:#e6e1d3;margin-top:9px}
+main{max-width:1000px;margin:0 auto;padding:20px}
+.school-register{padding:42px 0 56px;background:transparent}
+.school-register .label{font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--red)}
+.school-register .h2{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:700;font-size:clamp(34px,5vw,46px);line-height:1.05;color:var(--slate);margin-top:6px}
+.school-register .rule{width:48px;height:4px;background:var(--red);margin:14px auto 0}
+.school-register .form-intro{max-width:760px;margin:18px auto 0;color:var(--muted);line-height:1.7}
+.school-register .form-card{max-width:900px;margin:30px auto 0;background:#fff;border:1px solid #e4e0d5;border-radius:8px;padding:34px;box-shadow:0 12px 35px rgba(25,38,29,.08)}
+.school-register .form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 20px}
+.school-register .field{display:flex;flex-direction:column;gap:7px}
+.school-register .field.full{grid-column:1/-1}
+.school-register label,.school-register legend{font-size:12px;font-weight:800;letter-spacing:.04em;color:var(--slate)}
+.school-register input,.school-register select,.school-register textarea{width:100%;font:inherit;font-size:14px;color:var(--ink);background:#fff;border:1px solid #d8d7cf;border-radius:4px;padding:13px 14px;min-height:46px}
+.school-register textarea{min-height:110px;resize:vertical}
+.school-register input:focus,.school-register select:focus,.school-register textarea:focus{outline:2px solid rgba(215,166,42,.35);border-color:var(--gold)}
+.school-register fieldset{grid-column:1/-1;border:1px solid #e1dfd7;border-radius:5px;padding:16px}
+.school-register .checks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
+.school-register .check{display:flex;align-items:center;gap:9px;font-size:13px;color:var(--ink);font-weight:500;letter-spacing:0}
+.school-register .check input{width:17px;height:17px;min-height:0;accent-color:var(--red)}
+.school-register .form-actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:22px}
+.school-register .btn{display:inline-flex;align-items:center;font-family:inherit;font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:14px 22px;background:var(--red);color:#fff;border:0;text-decoration:none;cursor:pointer;border-radius:4px}
+.school-register .btn:hover{background:#831F29}
+.school-register .form-note{font-size:12px;color:var(--muted);line-height:1.6;margin-top:14px}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:18px;border-top:1px solid #ded9c9}
+@media(max-width:640px){.header-brand{gap:11px}.header-logo{width:58px;height:58px}.brand{font-size:25px}main{padding:12px}.school-register .form-card{padding:22px 17px}.school-register .form-grid,.school-register .checks{grid-template-columns:1fr}.school-register .field.full,.school-register fieldset{grid-column:auto}.school-register{padding-top:30px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="header-brand"><img class="header-logo" src="../03_Assets/Logo/dnss-logo.jpg" alt="Dominion Noble Standard Safety of Nigeria logo"><div class="brand">Dominion Noble Standard<br>Safety of Nigeria (DNSS)
+    <small>SCHOOL SECURITY REGISTRATION</small>
+  </div></div>
+</header>
+<main>
+<section class="school-register" id="school-registration">
+  <div class="wrap center">
+    <div class="label">SCHOOL SECURITY REGISTRATION</div>
+    <h2 class="h2" style="margin-top:6px">Register Your School for Security Services</h2>
+    <div class="rule"></div>
+    <p class="form-intro">Schools interested in DNSS security and protection services can submit their details below. Our team can use this information to understand your school’s needs and contact you to discuss the next steps.</p>
+    <div class="form-card" style="text-align:left">
+      <form id="school-security-form">
+        <div class="form-grid">
+          <div class="field"><label for="school-name">School name *</label><input id="school-name" name="School name" required autocomplete="organization" placeholder="Enter the registered school name"></div>
+          <div class="field"><label for="school-type">School type *</label><select id="school-type" name="School type" required><option value="">Select school type</option><option>Nursery / Kindergarten</option><option>Primary school</option><option>Secondary school</option><option>Combined (Primary and Secondary)</option><option>Tertiary institution</option><option>Other</option></select></div>
+          <div class="field full"><label for="school-address">School address *</label><input id="school-address" name="School address" required autocomplete="street-address" placeholder="Street address and area"></div>
+          <div class="field"><label for="school-city">City / Town *</label><input id="school-city" name="City or town" required></div>
+          <div class="field"><label for="school-state">State / FCT *</label><input id="school-state" name="State or FCT" required placeholder="e.g. FCT, Abuja"></div>
+          <div class="field"><label for="contact-person">Contact person’s full name *</label><input id="contact-person" name="Contact person" required autocomplete="name"></div>
+          <div class="field"><label for="contact-role">Position / Role *</label><input id="contact-role" name="Position or role" required placeholder="e.g. Proprietor, Principal, Administrator"></div>
+          <div class="field"><label for="contact-phone">Phone number *</label><input id="contact-phone" name="Phone number" type="tel" required autocomplete="tel" placeholder="e.g. 080XXXXXXXX"></div>
+          <div class="field"><label for="contact-email">Email address *</label><input id="contact-email" name="Email address" type="email" required autocomplete="email"></div>
+          <div class="field"><label for="students">Approximate number of students</label><input id="students" name="Approximate number of students" type="number" min="0" placeholder="Number of students"></div>
+          <div class="field"><label for="staff">Approximate number of staff</label><input id="staff" name="Approximate number of staff" type="number" min="0" placeholder="Number of staff"></div>
+          <fieldset>
+            <legend>What security support does your school need? *</legend>
+            <div class="checks">
+              <label class="check"><input type="checkbox" name="Security needs" value="School premises guarding"> School premises guarding</label>
+              <label class="check"><input type="checkbox" name="Security needs" value="Access control and visitor screening"> Access control and visitor screening</label>
+              <label class="check"><input type="checkbox" name="Security needs" value="Gate and perimeter security"> Gate and perimeter security</label>
+              <label class="check"><input type="checkbox" name="Security needs" value="Emergency response support"> Emergency response support</label>
+              <label class="check"><input type="checkbox" name="Security needs" value="Security assessment and advice"> Security assessment and advice</label>
+              <label class="check"><input type="checkbox" name="Security needs" value="Other / To be discussed"> Other / To be discussed</label>
+            </div>
+          </fieldset>
+          <div class="field full"><label for="security-details">Tell us about your security concerns or requirements</label><textarea id="security-details" name="Additional details" placeholder="Share any concerns, preferred coverage, operating hours or other relevant information."></textarea></div>
+          <div class="field full"><label class="check"><input type="checkbox" name="Consent" value="I confirm that the information provided is accurate and consent to DNSS contacting me about this enquiry." required> I confirm that the information provided is accurate and consent to DNSS contacting me about this enquiry. *</label></div>
+        </div>
+        <div class="form-actions"><button class="btn" type="submit">Submit School Registration Enquiry</button><span class="form-note">Submitting this form is an enquiry, not confirmation that security services have been contracted or deployed.</span></div>
+        <p class="form-note">When you submit, your email application will open with the registration details addressed to DNSS. Please send the prepared email to complete your enquiry.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+<footer>&copy; 2026 Dominion Noble Standard Safety of Nigeria (DNSS). All rights reserved.</footer>
+<script>
+(function(){
+  var form=document.getElementById('school-security-form');
+  if(!form) return;
+  form.addEventListener('submit',function(event){
+    event.preventDefault();
+    if(!form.reportValidity()) return;
+    var data=new FormData(form), lines=[];
+    var needs=data.getAll('Security needs');
+    for(var pair of data.entries()){
+      if(pair[0]==='Security needs' || pair[0]==='Consent') continue;
+      lines.push(pair[0]+': '+pair[1]);
+    }
+    lines.push('Security needs: '+(needs.length?needs.join(', '):'Not selected'));
+    lines.push('Consent: '+(data.get('Consent')||'Not provided'));
+    var subject='School Security Registration Enquiry - '+(data.get('School name')||'New School');
+    var body='DNSS SCHOOL SECURITY REGISTRATION ENQUIRY\\n\\n'+lines.join('\\n');
+    window.location.href='mailto:info@dnss.com.ng?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+  });
+})();
+</script>
+</body>
+</html>

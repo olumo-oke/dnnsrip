@@ -1,0 +1,10 @@
+DNSS project file manifest
+
+01_Main_Website/index.html | 407,497 bytes | SHA256 e9b904185c71a0f9e7519c272689d4c81886e69f9631f8c1b127db4101438826
+02_School_Registration_Form/schoolform.html | 10,864 bytes | SHA256 7e7ac8c747fd85c63fde0215abe981817036e8898d58522b5551309915b9df5e
+03_Assets/Logo/dnss-logo.jpg | 71,889 bytes | SHA256 b2776be7bf49985f8abbb8b2c818884d522151b1e5db5d28762f6605539aa5ac
+04_Previous_Versions/DNSS_website_before_message_update.html | 399,778 bytes | SHA256 6b5348bbcbb242d88dadfb370b5e8219203e3d2d11ded5c04278fc5a923b3103
+04_Previous_Versions/DNSS_website_initial_metrics_update.html | 399,852 bytes | SHA256 211c232e971d30af3b562d39957f53ac162225e0b1475dae9f685a5e2feb31db
+04_Previous_Versions/DNSS_website_message_update.html | 399,358 bytes | SHA256 11b1f951f34904a7c6e40121922549a7aa1ba5587ed2ef021df95ebf495037cf
+05_Source_Files/original_website_source.txt | 400,530 bytes | SHA256 5870b4cd13d87ef5fc0615c2b8e4bc090990c591e6e2501c9dfe872699c232d7
+README.md | 1,434 bytes | SHA256 8235c84454a00faf96778df1f96e23ef86ca64bc54786be17742356223cc0e3a
